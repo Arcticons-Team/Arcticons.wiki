@@ -1,1 +1,1 @@
-_work in progress_
+If you want additional guidance, [come chat with us on Matrix](https://matrix.to/#/#arcticons-central:matrix.org)! 
