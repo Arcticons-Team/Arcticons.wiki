@@ -1,0 +1,1 @@
+Still have questions? Join our [Matrix space](https://matrix.to/#/#arcticons-central:matrix.org) or [mail us](mailto:arcticons@onnno.nl)!
